@@ -7,11 +7,13 @@ description: >-
 user-invocable: true
 ---
 
+
+For every example below, resolve `scripts/fetch_lightwell_packages.py` from the skills checkout or installed plugin. Use `python3 "${CLAUDE_SKILL_DIR}/../../../scripts/fetch_lightwell_packages.py"` with the example arguments. Keep the working directory in the user's project so relative input paths still work.
 # Triage a Lightwell vulnerability id
 
 Answer "is this fixed in Lightwell?" from the Network API. Present the rows and what each stream promises. Leave the version choice to the user.
 
-Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Run the commands below from the repository root. Always pass `--json`. The table view omits `upstream`, and that array is the CVE list for the advisory.
+Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Always pass `--json`. The table view omits `upstream`, and that array is the CVE list for the advisory.
 
 ## Classify the id first
 

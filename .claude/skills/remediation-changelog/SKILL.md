@@ -6,11 +6,13 @@ description: >-
 user-invocable: true
 ---
 
+
+For every example below, resolve `scripts/fetch_lightwell_packages.py` from the skills checkout or installed plugin. Use `python3 "${CLAUDE_SKILL_DIR}/../../../scripts/fetch_lightwell_packages.py"` with the example arguments. Keep the working directory in the user's project so relative input paths still work.
 # Compare two Lightwell releases of one package
 
 Show the CVE difference between two published versions. `upstream` on each advisory is the CVE list for that release. Leave the version choice to the user.
 
-Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Stream meanings for a single id live in [triage-cve](../triage-cve/SKILL.md). Run the commands below from the repository root. Always pass `--json`. The table view omits `upstream`.
+Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Stream meanings for a single id live in [triage-cve](../triage-cve/SKILL.md). Always pass `--json`. The table view omits `upstream`.
 
 ## Resolve the two versions
 

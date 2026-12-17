@@ -4,6 +4,8 @@ description: Use when asked to look up, fetch, query, or list Lightwell validate
 user-invocable: true
 ---
 
+
+For every example below, resolve `scripts/fetch_lightwell_packages.py` from the skills checkout or installed plugin. Use `python3 "${CLAUDE_SKILL_DIR}/../../../scripts/fetch_lightwell_packages.py"` with the example arguments. Keep the working directory in the user's project so relative input paths still work.
 # Lightwell Network API Skill
 
 Query Lightwell package and advisory data from the **Lightwell Network** API on `console.redhat.com`. This is the cross-repo view of packages Lightwell has published — filterable by ecosystem, name, and security level (validated / remediated / predisclosure).
@@ -103,7 +105,7 @@ def list_packages(token, **filters):
 
 ## Invocation
 
-Run the bundled script by its path relative to the repo root (from the `lightwell-skills` git directory):
+Run the bundled script using the helper path described above:
 
 ```bash
 python3 scripts/fetch_lightwell_packages.py <command> [filters]
@@ -238,7 +240,7 @@ python3 scripts/fetch_lightwell_packages.py coverage-reports packages <uuid> \
 
 ## Query examples
 
-Paths are relative to the repo root (run from the `lightwell-skills` git directory):
+Use the same helper path as above:
 
 ```bash
 # All remediated maven packages matching "spring"

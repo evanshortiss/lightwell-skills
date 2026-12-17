@@ -6,11 +6,13 @@ description: >-
 user-invocable: true
 ---
 
+
+For every example below, resolve `scripts/fetch_lightwell_packages.py` from the skills checkout or installed plugin. Use `python3 "${CLAUDE_SKILL_DIR}/../../../scripts/fetch_lightwell_packages.py"` with the example arguments. Keep the working directory in the user's project so relative input paths still work.
 # List Lightwell builds for one pinned version
 
 Find the `rhlw` baselines and `.n` builds that patch one upstream version, and list the CVEs on each. Leave the version choice to the user.
 
-Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). How to read one version string lives in [explain-version](../explain-version/SKILL.md). Run commands from the repository root and pass `--json`. The table view omits `upstream`.
+Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). How to read one version string lives in [explain-version](../explain-version/SKILL.md). Pass `--json`. The table view omits `upstream`.
 
 ## Find the builds
 

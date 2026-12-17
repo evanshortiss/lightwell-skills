@@ -7,11 +7,13 @@ description: >-
 user-invocable: true
 ---
 
+
+For every example below, resolve `scripts/fetch_lightwell_packages.py` from the skills checkout or installed plugin. Use `python3 "${CLAUDE_SKILL_DIR}/../../../scripts/fetch_lightwell_packages.py"` with the example arguments. Keep the working directory in the user's project so relative input paths still work.
 # List Lightwell repositories by stream
 
 Show the repositories for each publication stream and what that stream promises. Leave the choice of stream to the user.
 
-Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Run the command from the repository root and pass `--json`.
+Credentials, roles, and the 403 / 428 setup live in [network-api](../network-api/SKILL.md). Pass `--json`.
 
 ## Query
 
