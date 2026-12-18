@@ -1,6 +1,6 @@
 {
   "name": "lightwell-skills",
-  "owner": { "name": "evanshortiss" },
+  "owner": { "name": "lightwell-experience" },
   "plugins": [
     {
       "name": "lightwell-skills",
