@@ -13,13 +13,13 @@ The plugin includes all six skills and their Python helper. You need Python 3, G
 In an interactive Claude Code terminal (v2.1.337 or later), enter this command to install the plugin for your user account.
 
 ```text
-/plugin install evanshortiss/lightwell-skills
+/plugin install lightwell-experience/lightwell-skills
 ```
 
 For older versions with marketplace support, run these commands one at a time in Claude Code.
 
 ```text
-/plugin marketplace add evanshortiss/lightwell-skills
+/plugin marketplace add lightwell-experience/lightwell-skills
 /plugin install lightwell-skills@lightwell-skills
 /reload-plugins
 ```
@@ -31,7 +31,7 @@ Open `/plugin` and check **Installed**. See [Claude Code’s installation guide]
 Run these commands in your shell from the directory containing your application and the skills checkout. Skip the clone if you already have it.
 
 ```sh
-git clone https://github.com/evanshortiss/lightwell-skills.git
+git clone https://github.com/lightwell-experience/lightwell-skills.git
 claude --plugin-dir ./lightwell-skills
 ```
 
